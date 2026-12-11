@@ -103,6 +103,7 @@ Automating evidence gathering is critical to reducing audit fatigue and keeping 
 - [TrazTech Cloud Security Posture Check](https://traztech.ca/tools/cloud-security-posture-check)  - Free cloud configuration assessment that generates evidence of your security posture.
 - [Anecdotes.ai](https://anecdotes.ai)  - AI-powered evidence collection that maps artifacts to controls across frameworks.
 - [CloudQuery](https://cloudquery.io)  - Open-source: sync cloud assets to a database for evidence snapshots. ([GitHub](https://github.com/cloudquery/cloudquery))
+- [ConMon Kit](https://conmonkit.com/check/)  - Free browser tool that checks FedRAMP vulnerability report JSON files against the public schemas. Files are never uploaded.
 - [Drata Autopilot](https://drata.com)  - Continuous evidence collection with automated screenshots and API-based config pulls.
 - [Hyperproof Hypersync](https://hyperproof.io)  - Syncs evidence from cloud providers, SaaS tools, and ticketing systems on a schedule.
 - [Orca Security](https://orca.security)  - Agentless cloud evidence collection across workloads, configurations, and identities.
